@@ -1,0 +1,53 @@
+<Solution>
+  <Folder Name="/00 - SQL Fundamentals/">
+    <Project Path="src/SqlFundamentals/SqlFundamentals.csproj" />
+  </Folder>
+  <Folder Name="/01 - CRUD Operations/">
+    <Project Path="src/CrudOperations/CrudOperations.csproj" />
+  </Folder>
+  <Folder Name="/02 - Filtering and Sorting/">
+    <Project Path="src/FilteringAndSorting/FilteringAndSorting.csproj" />
+  </Folder>
+  <Folder Name="/03 - Joins/">
+    <Project Path="src/Joins/Joins.csproj" />
+  </Folder>
+  <Folder Name="/04 - Aggregations and Grouping/">
+    <Project Path="src/AggregationsAndGrouping/AggregationsAndGrouping.csproj" />
+  </Folder>
+  <Folder Name="/05 - Subqueries/">
+    <Project Path="src/Subqueries/Subqueries.csproj" />
+  </Folder>
+  <Folder Name="/06 - Indexes/">
+    <Project Path="src/Indexes/Indexes.csproj" />
+  </Folder>
+  <Folder Name="/07 - Transactions/">
+    <Project Path="src/Transactions/Transactions.csproj" />
+  </Folder>
+  <Folder Name="/08 - Views/">
+    <Project Path="src/Views/Views.csproj" />
+  </Folder>
+  <Folder Name="/09 - Stored Procedures and Functions/">
+    <Project Path="src/StoredProceduresAndFunctions/StoredProceduresAndFunctions.csproj" />
+  </Folder>
+  <Folder Name="/10 - Window Functions/">
+    <Project Path="src/WindowFunctions/WindowFunctions.csproj" />
+  </Folder>
+  <Folder Name="/11 - Common Table Expressions/">
+    <Project Path="src/CommonTableExpressions/CommonTableExpressions.csproj" />
+  </Folder>
+  <Folder Name="/12 - Set Operations/">
+    <Project Path="src/SetOperations/SetOperations.csproj" />
+  </Folder>
+  <Folder Name="/13 - Database Design and Normalization/">
+    <Project Path="src/DatabaseDesign/DatabaseDesign.csproj" />
+  </Folder>
+  <Folder Name="/14 - Query Optimization/">
+    <Project Path="src/QueryOptimization/QueryOptimization.csproj" />
+  </Folder>
+  <Folder Name="/999 - Interview Questions/">
+    <Project Path="src/InterviewQuestions/InterviewQuestions.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/Mastering.SQL.Tests/Mastering.SQL.Tests.csproj" />
+  </Folder>
+</Solution>
